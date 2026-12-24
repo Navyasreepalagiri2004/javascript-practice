@@ -1,0 +1,7 @@
+// Program to display fruit names using forEach()
+
+const fruits = ["Apple", "Mango", "Banana", "Orange"];
+
+fruits.forEach(function(fruit) {
+    console.log("I like " + fruit);
+});
