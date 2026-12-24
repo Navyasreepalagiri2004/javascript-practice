@@ -1,0 +1,15 @@
+let maths = 85;
+let physics = 75;
+let chemistry = 90;
+
+let total = maths + physics + chemistry;
+let average = total / 3;
+
+console.log("Total Marks: " + total);
+console.log("Average Marks: " + average);
+
+if (average >= 40) {
+    console.log("Pass");
+} else {
+    console.log("Fail");
+}
