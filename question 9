@@ -3,3 +3,5 @@ const student = {
     age: 21,
     course: "JavaScript"
 };
+console.log("student"+name);
+console.log(""student"+age);
