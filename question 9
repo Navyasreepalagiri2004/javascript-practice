@@ -1,0 +1,5 @@
+const student = {
+    name: "Navya",
+    age: 21,
+    course: "JavaScript"
+};
