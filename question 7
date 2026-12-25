@@ -1,0 +1,6 @@
+function findSquare(number) {
+    let result = number * number;
+    return result;
+}
+
+console.log(findSquare(7));
