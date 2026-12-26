@@ -1,0 +1,17 @@
+class Employee {
+    constructor(name, salary, department) {
+        this.name = name;
+        this.salary = salary;
+        this.department = department;
+    }
+
+    displayDetails() {
+        console.log("Name: " + this.name);
+        console.log("Salary: " + this.salary);
+        console.log("Department: " + this.department);
+    }
+}
+
+const employee1 = new Employee("Navya", 25000, "IT");
+
+employee1.displayDetails();
