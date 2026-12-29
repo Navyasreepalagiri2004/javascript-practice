@@ -1,0 +1,8 @@
+let binary = "1011";
+let decimal = 0;
+
+for (let digit of binary) {
+    decimal = decimal * 2 + Number(digit);
+}
+
+console.log(decimal);
