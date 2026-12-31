@@ -1,0 +1,9 @@
+for (let i = 1; i <= 5; i++) {         // Outer loop controls rows
+
+   
+    for (let j = 1; j <= i; j++) {      // Inner loop prints stars
+        document.write("*");
+    }
+
+    document.write("<br>");              // Move to next line
+}
