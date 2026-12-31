@@ -1,0 +1,12 @@
+let a = 4;
+let b = 6;     // Take two numbers
+let lcm = Math.max(a, b);      // Start checking from the bigger number
+while (true) {      // Check until we find a common multiple
+    if (lcm % a === 0 && lcm % b === 0) {       // Check whether lcm is divisible by both numbers
+        break;      // Stop when LCM is found
+    }
+    lcm++;     // Increase lcm by 1
+}
+
+
+console.log("LCM =", lcm);    // Print the answer
