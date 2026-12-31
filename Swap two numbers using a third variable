@@ -1,0 +1,7 @@
+let a = 10;
+let b = 20;      // Declare two variables
+console.log("Before swapping:", a, b);      // Print before swapping
+let temp = a;     // Create a temporary variable
+a = b;     // Assign b value to a
+b = temp;    // Assign temp value to b
+console.log("After swapping:", a, b);     // Print after swapping
