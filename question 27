@@ -1,0 +1,10 @@
+// First two Fibonacci numbers
+let a = 0; 
+let b = 1;
+console.log(a);       // Print first number
+for (let i = 1; i < 7; i++) {     // Repeat 6 times
+    let next = a + b;       // Add previous two numbers
+    console.log(next);           // Print next number
+    a = b;                       // Move b value into a
+    b = next;                   // Move next value into b
+}
