@@ -1,0 +1,14 @@
+let num = 153;       // Store the number
+let original = num;     // Keep the original number for comparison
+let sum = 0;      // Initialize sum with 0
+while (num > 0) {     // Repeat until num becomes 0
+    let digit = num % 10;     // Get the last digit of the number
+    sum = sum + digit ** 3;    // Calculate the cube of the digit and add it to sum
+    num = Math.floor(num / 10);      // Remove the last digit
+}
+if (sum === original) {     // Check whether sum equals the original number
+    console.log("Armstrong Number");       // If both are equal, it is an Armstrong number
+
+} else {
+    console.log("Not Armstrong Number");   // If both are not equal, it is not an Armstrong number
+}
