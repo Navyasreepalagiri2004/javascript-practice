@@ -1,0 +1,13 @@
+let num = 28;       // Store the number
+let sum = 0;       // Initialize sum
+for (let i = 1; i < num; i++) {       // Check all numbers from 1 to num-1
+   if (num % i === 0) {   // Check whether i divides num exactly
+        sum = sum + i;     // Add the factor to sum
+    }
+}
+if (sum === num) {     // Compare sum with original number
+    console.log("Perfect Number");
+}
+else {
+    console.log("Not a Perfect Number");
+}
