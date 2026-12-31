@@ -1,0 +1,10 @@
+let a = 24;
+let b = 36;      // Declare two numbers
+let hcf = 1;    // Initialize HCF with 1
+for (let i = 1; i <= Math.min(a, b); i++) {      // Loop from 1 to the smaller number
+    if (a % i === 0 && b % i === 0) {      // Check whether both numbers are divisible by i
+        hcf = i;     // Store the common factor
+    }
+}
+
+console.log("HCF =", hcf);     // Print the final HCF
